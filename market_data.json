@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T06:54:08.161183+00:00",
+  "last_update": "2026-11-29T16:51:42.257510+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -79,8 +79,8 @@
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6541,
-      "trend": -0.15,
+      "price": 6.6449,
+      "trend": -0.29,
       "currency": null,
       "unit": null
     },
@@ -95,8 +95,8 @@
     {
       "ticker": "USDMAD=X",
       "name": "USD / MAD",
-      "price": 9.6936,
-      "trend": -0.23,
+      "price": 10.0322,
+      "trend": 3.49,
       "currency": null,
       "unit": null
     },
@@ -264,36 +264,36 @@
     "EUR": 0.9114,
     "GBP": 0.7634,
     "JPY": 159.515,
-    "CAD": 1.4248,
+    "CAD": 1.4245,
     "AUD": 1.5036,
-    "CNY": 6.6541,
+    "CNY": 6.6449,
     "CHF": 0.8357,
-    "HKD": 7.8297,
+    "HKD": 7.8294,
     "SGD": 1.2903,
     "SEK": 10.2618,
-    "KRW": 1333.9,
+    "KRW": 1333.0,
     "NOK": 9.809,
     "NZD": 1.8303,
-    "INR": 92.99,
-    "MXN": 19.7027,
-    "TWD": 32.9179,
-    "ZAR": 17.3695,
-    "BRL": 5.6503,
+    "INR": 92.98,
+    "MXN": 19.627,
+    "TWD": 32.979,
+    "ZAR": 17.3673,
+    "BRL": 5.5582,
     "DKK": 6.8341,
-    "PLN": 4.0777,
-    "THB": 34.02,
-    "IDR": 18295.0,
-    "HUF": 338.195,
-    "CZK": 22.246,
-    "ILS": 3.3118,
+    "PLN": 4.0791,
+    "THB": 33.89,
+    "IDR": 18375.0,
+    "HUF": 338.08,
+    "CZK": 22.323,
+    "ILS": 3.3221,
     "CLP": 1029.6,
-    "PHP": 63.69,
-    "AED": 3.6715,
-    "COP": 3547.95,
-    "SAR": 3.6325,
-    "MYR": 4.1195,
+    "PHP": 63.68,
+    "AED": 3.6726,
+    "COP": 3473.49,
+    "SAR": 3.7512,
+    "MYR": 4.1205,
     "RON": 4.8613,
-    "MAD": 9.6936
+    "MAD": 10.0322
   },
   "exchanger_audit": {
     "total_requested": 33,
@@ -301,13 +301,7 @@
     "validated": 33,
     "bounds_rejected": [],
     "fetch_failed": [],
-    "cross_check_deviations": {
-      "BRL": {
-        "scraped": 5.6503,
-        "ecb": 5.4984,
-        "deviation_pct": 2.76
-      }
-    },
+    "cross_check_deviations": {},
     "cross_check_source": "ECB",
     "final_count": 34
   }
