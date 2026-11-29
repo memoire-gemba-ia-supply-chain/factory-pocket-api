@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T16:51:42.257510+00:00",
+  "last_update": "2026-11-29T23:54:18.883924+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -55,24 +55,24 @@
     {
       "ticker": "EURUSD=X",
       "name": "EUR / USD",
-      "price": 1.0972,
-      "trend": 0.02,
+      "price": 1.0935,
+      "trend": -0.34,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDJPY=X",
       "name": "USD / JPY",
-      "price": 159.515,
-      "trend": 0.15,
+      "price": 159.558,
+      "trend": 0.17,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.3099,
-      "trend": -0.07,
+      "price": 1.3095,
+      "trend": -0.09,
       "currency": null,
       "unit": null
     },
@@ -87,8 +87,8 @@
     {
       "ticker": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 104.01,
-      "trend": 0.33,
+      "price": 104.07,
+      "trend": 0.06,
       "currency": null,
       "unit": "pts"
     },
@@ -121,40 +121,40 @@
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 90.84,
-      "trend": -3.98,
+      "price": 90.7,
+      "trend": -4.97,
       "currency": "USD",
       "unit": "USD/bbl"
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 83.08,
-      "trend": -0.72,
+      "price": 83.25,
+      "trend": 0.2,
       "currency": "USD",
       "unit": "USD/bbl"
     },
     {
       "ticker": "NG=F",
       "name": "Natural Gas",
-      "price": 3.491,
-      "trend": 6.79,
+      "price": 3.429,
+      "trend": -1.78,
       "currency": "USD",
       "unit": "USD/MMBtu"
     },
     {
       "ticker": "HO=F",
       "name": "Heating Oil",
-      "price": 3.6752,
-      "trend": -0.74,
+      "price": 3.6758,
+      "trend": -1.04,
       "currency": "USD",
       "unit": "USD/gal"
     },
     {
       "ticker": "RB=F",
       "name": "Gasoline (RBOB)",
-      "price": 2.443,
-      "trend": 0.03,
+      "price": 2.4405,
+      "trend": -0.14,
       "currency": "USD",
       "unit": "USD/gal"
     }
@@ -163,24 +163,24 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3668.5,
-      "trend": 3.75,
+      "price": 3715.3999,
+      "trend": 2.08,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "SI=F",
       "name": "Silver",
-      "price": 43.702,
-      "trend": 9.11,
+      "price": 44.305,
+      "trend": 2.64,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "HG=F",
       "name": "Copper",
-      "price": 5.6005,
-      "trend": 5.03,
+      "price": 5.6255,
+      "trend": 1.97,
       "currency": "USD",
       "unit": "USD/lb"
     },
@@ -195,16 +195,16 @@
     {
       "ticker": "PL=F",
       "name": "Platinum",
-      "price": 1312.4,
-      "trend": 5.72,
+      "price": 1327.4,
+      "trend": 1.03,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "PA=F",
       "name": "Palladium",
-      "price": 891.0,
-      "trend": 7.21,
+      "price": 901.0,
+      "trend": 2.53,
       "currency": "USD",
       "unit": "USD/oz"
     }
@@ -261,36 +261,36 @@
   ],
   "rates": {
     "USD": 1.0,
-    "EUR": 0.9114,
-    "GBP": 0.7634,
-    "JPY": 159.515,
-    "CAD": 1.4245,
-    "AUD": 1.5036,
+    "EUR": 0.9145,
+    "GBP": 0.7637,
+    "JPY": 159.559,
+    "CAD": 1.4254,
+    "AUD": 1.5046,
     "CNY": 6.6449,
-    "CHF": 0.8357,
-    "HKD": 7.8294,
-    "SGD": 1.2903,
-    "SEK": 10.2618,
-    "KRW": 1333.0,
-    "NOK": 9.809,
-    "NZD": 1.8303,
+    "CHF": 0.8367,
+    "HKD": 7.8275,
+    "SGD": 1.2906,
+    "SEK": 10.2641,
+    "KRW": 1335.52,
+    "NOK": 9.8078,
+    "NZD": 1.8312,
     "INR": 92.98,
-    "MXN": 19.627,
+    "MXN": 19.646,
     "TWD": 32.979,
-    "ZAR": 17.3673,
+    "ZAR": 17.3562,
     "BRL": 5.5582,
-    "DKK": 6.8341,
-    "PLN": 4.0791,
-    "THB": 33.89,
+    "DKK": 6.8357,
+    "PLN": 4.0816,
+    "THB": 33.88,
     "IDR": 18375.0,
-    "HUF": 338.08,
-    "CZK": 22.323,
-    "ILS": 3.3221,
+    "HUF": 338.41,
+    "CZK": 22.318,
+    "ILS": 3.3195,
     "CLP": 1029.6,
-    "PHP": 63.68,
-    "AED": 3.6726,
+    "PHP": 63.686,
+    "AED": 3.6728,
     "COP": 3473.49,
-    "SAR": 3.7512,
+    "SAR": 3.7513,
     "MYR": 4.1205,
     "RON": 4.8613,
     "MAD": 10.0322
