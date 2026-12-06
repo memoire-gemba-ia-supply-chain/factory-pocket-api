@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T03:06:59.901269+00:00",
+  "last_update": "2026-12-06T13:08:04.730280+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -79,8 +79,8 @@
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6548,
-      "trend": -0.08,
+      "price": 6.6693,
+      "trend": 0.14,
       "currency": null,
       "unit": null
     },
@@ -171,40 +171,40 @@
     {
       "ticker": "SI=F",
       "name": "Silver",
-      "price": 45.683,
-      "trend": -0.53,
+      "price": 46.123,
+      "trend": 0.43,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "HG=F",
       "name": "Copper",
-      "price": 5.578,
-      "trend": -0.71,
+      "price": 5.6555,
+      "trend": 0.67,
       "currency": "USD",
       "unit": "USD/lb"
     },
     {
       "ticker": "ALI=F",
       "name": "Aluminium",
-      "price": 2929.25,
-      "trend": -0.14,
+      "price": 2879.25,
+      "trend": -1.85,
       "currency": "USD",
       "unit": "USD/t"
     },
     {
       "ticker": "PL=F",
       "name": "Platinum",
-      "price": 1351.1,
-      "trend": -0.27,
+      "price": 1349.6,
+      "trend": -0.38,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "PA=F",
       "name": "Palladium",
-      "price": 956.3,
-      "trend": 1.45,
+      "price": 967.0,
+      "trend": 2.59,
       "currency": "USD",
       "unit": "USD/oz"
     }
@@ -213,16 +213,16 @@
     {
       "ticker": "SB=F",
       "name": "Sugar #11",
-      "price": 18.08,
-      "trend": -0.39,
+      "price": 18.04,
+      "trend": -0.61,
       "currency": null,
       "unit": "¢/lb"
     },
     {
       "ticker": "KC=F",
       "name": "Coffee",
-      "price": 271.95,
-      "trend": -1.23,
+      "price": 275.0,
+      "trend": -0.13,
       "currency": null,
       "unit": "¢/lb"
     },
@@ -237,16 +237,16 @@
     {
       "ticker": "ZW=F",
       "name": "Wheat",
-      "price": 557.5,
-      "trend": -0.71,
+      "price": 584.5,
+      "trend": 4.1,
       "currency": null,
       "unit": "¢/bu"
     },
     {
       "ticker": "ZC=F",
       "name": "Corn",
-      "price": 444.5,
-      "trend": -1.22,
+      "price": 460.25,
+      "trend": 2.28,
       "currency": null,
       "unit": "¢/bu"
     },
@@ -266,7 +266,7 @@
     "JPY": 160.935,
     "CAD": 1.4234,
     "AUD": 1.5184,
-    "CNY": 6.6548,
+    "CNY": 6.6693,
     "CHF": 0.8529,
     "HKD": 7.8346,
     "SGD": 1.2951,
