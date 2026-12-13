@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-12T09:18:24.946250+00:00",
+  "last_update": "2026-12-13T01:55:38.371619+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -71,16 +71,16 @@
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.2908,
-      "trend": -1.09,
+      "price": 1.2918,
+      "trend": 0.08,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6762,
-      "trend": -0.03,
+      "price": 6.6723,
+      "trend": -0.09,
       "currency": null,
       "unit": null
     },
@@ -262,11 +262,11 @@
   "rates": {
     "USD": 1.0,
     "EUR": 0.9292,
-    "GBP": 0.7747,
+    "GBP": 0.7741,
     "JPY": 161.56,
     "CAD": 1.4382,
     "AUD": 1.5323,
-    "CNY": 6.6762,
+    "CNY": 6.6723,
     "CHF": 0.8625,
     "HKD": 7.83,
     "SGD": 1.2967,
