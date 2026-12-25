@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T19:40:59.897880+00:00",
+  "last_update": "2026-12-25T23:49:37.497417+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -55,8 +55,8 @@
     {
       "ticker": "EURUSD=X",
       "name": "EUR / USD",
-      "price": 1.0716,
-      "trend": 0.39,
+      "price": 1.0704,
+      "trend": 0.28,
       "currency": null,
       "unit": null
     },
@@ -71,8 +71,8 @@
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.2792,
-      "trend": 0.32,
+      "price": 1.2796,
+      "trend": 0.36,
       "currency": null,
       "unit": null
     },
@@ -103,8 +103,8 @@
     {
       "ticker": "EURMAD=X",
       "name": "EUR / MAD",
-      "price": 11.0,
-      "trend": 3.37,
+      "price": 10.998,
+      "trend": 3.35,
       "currency": null,
       "unit": null
     },
@@ -261,24 +261,24 @@
   ],
   "rates": {
     "USD": 1.0,
-    "EUR": 0.9332,
-    "GBP": 0.7818,
+    "EUR": 0.9342,
+    "GBP": 0.7815,
     "JPY": 161.8,
     "CAD": 1.4341,
     "AUD": 1.5324,
     "CNY": 6.6713,
     "CHF": 0.8611,
-    "HKD": 7.8374,
-    "SGD": 1.2985,
+    "HKD": 7.8377,
+    "SGD": 1.2987,
     "SEK": 10.4963,
-    "KRW": 1335.52,
+    "KRW": 1332.78,
     "NOK": 9.9432,
     "NZD": 1.8522,
     "INR": 92.93,
     "MXN": 19.844,
-    "TWD": 32.984,
+    "TWD": 32.983,
     "ZAR": 17.7337,
-    "BRL": 5.6474,
+    "BRL": 5.6436,
     "DKK": 6.9838,
     "PLN": 4.1227,
     "THB": 34.02,
