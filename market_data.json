@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T05:31:33.840212+00:00",
+  "last_update": "2026-12-25T13:28:01.006729+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -45,8 +45,8 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60288.1602,
-      "trend": -0.54,
+      "price": 60245.0391,
+      "trend": -0.61,
       "currency": null,
       "unit": "pts"
     }
@@ -55,32 +55,32 @@
     {
       "ticker": "EURUSD=X",
       "name": "EUR / USD",
-      "price": 1.0705,
-      "trend": 0.29,
+      "price": 1.0716,
+      "trend": 0.39,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDJPY=X",
       "name": "USD / JPY",
-      "price": 161.933,
-      "trend": 0.08,
+      "price": 161.8,
+      "trend": -0.01,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.2785,
-      "trend": 0.28,
+      "price": 1.2792,
+      "trend": 0.32,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6827,
-      "trend": -0.34,
+      "price": 6.6703,
+      "trend": -0.52,
       "currency": null,
       "unit": null
     },
@@ -95,8 +95,8 @@
     {
       "ticker": "USDMAD=X",
       "name": "USD / MAD",
-      "price": 10.2906,
-      "trend": 3.27,
+      "price": 10.2889,
+      "trend": 3.25,
       "currency": null,
       "unit": null
     },
@@ -111,8 +111,8 @@
     {
       "ticker": "GBPMAD=X",
       "name": "GBP / MAD",
-      "price": 13.149,
-      "trend": 3.42,
+      "price": 13.16,
+      "trend": 3.5,
       "currency": null,
       "unit": null
     }
@@ -261,39 +261,39 @@
   ],
   "rates": {
     "USD": 1.0,
-    "EUR": 0.9341,
-    "GBP": 0.7821,
-    "JPY": 161.949,
-    "CAD": 1.4339,
-    "AUD": 1.5342,
-    "CNY": 6.6827,
-    "CHF": 0.8628,
-    "HKD": 7.8361,
-    "SGD": 1.2987,
-    "SEK": 10.4936,
-    "KRW": 1333.01,
-    "NOK": 9.9446,
-    "NZD": 1.8541,
+    "EUR": 0.9332,
+    "GBP": 0.7818,
+    "JPY": 161.8,
+    "CAD": 1.4341,
+    "AUD": 1.5324,
+    "CNY": 6.6703,
+    "CHF": 0.8611,
+    "HKD": 7.8374,
+    "SGD": 1.2986,
+    "SEK": 10.4879,
+    "KRW": 1342.14,
+    "NOK": 9.9432,
+    "NZD": 1.8522,
     "INR": 92.93,
-    "MXN": 19.816,
-    "TWD": 32.968,
-    "ZAR": 17.7335,
-    "BRL": 5.642,
-    "DKK": 6.9833,
+    "MXN": 19.844,
+    "TWD": 32.989,
+    "ZAR": 17.7337,
+    "BRL": 5.6474,
+    "DKK": 6.9838,
     "PLN": 4.1227,
-    "THB": 33.99,
+    "THB": 34.02,
     "IDR": 18425.0,
     "HUF": 341.68,
     "CZK": 22.821,
-    "ILS": 3.2937,
-    "CLP": 1013.43,
-    "PHP": 64.158,
-    "AED": 3.6728,
+    "ILS": 3.2733,
+    "CLP": 1012.93,
+    "PHP": 64.039,
+    "AED": 3.6729,
     "COP": 3381.76,
-    "SAR": 3.7515,
+    "SAR": 3.7516,
     "MYR": 4.1565,
     "RON": 5.0065,
-    "MAD": 10.2906
+    "MAD": 10.2889
   },
   "exchanger_audit": {
     "total_requested": 33,
