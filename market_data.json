@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-27T12:57:05.264389+00:00",
+  "last_update": "2026-12-27T18:46:16.239554+00:00",
   "totalItems": 31,
   "indices": [
     {
@@ -79,8 +79,8 @@
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.6808,
-      "trend": -0.36,
+      "price": 6.6803,
+      "trend": -0.37,
       "currency": null,
       "unit": null
     },
@@ -95,8 +95,8 @@
     {
       "ticker": "USDMAD=X",
       "name": "USD / MAD",
-      "price": 10.2889,
-      "trend": 3.25,
+      "price": 10.2733,
+      "trend": 3.09,
       "currency": null,
       "unit": null
     },
@@ -111,8 +111,8 @@
     {
       "ticker": "GBPMAD=X",
       "name": "GBP / MAD",
-      "price": 12.7144,
-      "trend": -0.71,
+      "price": 13.138,
+      "trend": 3.33,
       "currency": null,
       "unit": null
     }
@@ -264,36 +264,36 @@
     "EUR": 0.9368,
     "GBP": 0.7815,
     "JPY": 161.809,
-    "CAD": 1.4341,
+    "CAD": 1.434,
     "AUD": 1.5324,
-    "CNY": 6.6808,
+    "CNY": 6.6803,
     "CHF": 0.8654,
-    "HKD": 7.8377,
+    "HKD": 7.8375,
     "SGD": 1.2987,
-    "SEK": 10.4963,
+    "SEK": 10.496,
     "KRW": 1332.78,
     "NOK": 9.9432,
     "NZD": 1.8522,
     "INR": 92.93,
-    "MXN": 19.85,
-    "TWD": 32.983,
-    "ZAR": 17.7337,
+    "MXN": 19.848,
+    "TWD": 33.018,
+    "ZAR": 17.7335,
     "BRL": 5.6436,
     "DKK": 6.9838,
     "PLN": 4.1227,
     "THB": 34.02,
-    "IDR": 18425.0,
+    "IDR": 18347.0,
     "HUF": 341.68,
     "CZK": 22.821,
     "ILS": 3.2824,
     "CLP": 1012.93,
     "PHP": 64.061,
-    "AED": 3.6726,
-    "COP": 3381.76,
+    "AED": 3.6724,
+    "COP": 3381.77,
     "SAR": 3.7516,
-    "MYR": 4.1587,
+    "MYR": 4.155,
     "RON": 5.0065,
-    "MAD": 10.2889
+    "MAD": 10.2733
   },
   "exchanger_audit": {
     "total_requested": 33,
