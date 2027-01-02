@@ -15,12 +15,13 @@ Designed for GitHub Actions cron (every 2h).
 """
 
 import json
+import math
 import os
 import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 try:
     import yfinance as yf
@@ -193,33 +194,36 @@ CURRENCY_MAP = {
 def fetch_with_retry(ticker: str, retries: int = MAX_RETRIES) -> dict | None:
     delay = RETRY_DELAY
     for attempt in range(1, retries + 1):
+        # Yahoo can return an empty 5d chart for futures with recent daily bars.
+        period = "5d" if attempt == 1 else "1mo"
         try:
-            data = yf.download(ticker, period="5d", interval="1d",
+            data = yf.download(ticker, period=period, interval="1d",
                                progress=False, timeout=15)
             if data.empty or len(data) < 2:
-                print(f"  ⚠  {ticker}: not enough data (rows={len(data)})")
-                return None
+                raise ValueError(f"not enough data (rows={len(data)})")
 
             if hasattr(data.columns, 'levels') and len(data.columns.levels) > 1:
                 data.columns = data.columns.droplevel(1)
 
-            # Drop NaN rows before extracting prices
             close_series = data["Close"].dropna()
+            if period == "1mo":
+                # Keep both closes recent even when requesting a wider chart.
+                cutoff = datetime.now(timezone.utc).date() - timedelta(days=7)
+                close_series = close_series[close_series.index.date >= cutoff]
             if len(close_series) < 2:
-                print(f"  ⚠  {ticker}: not enough non-NaN close prices")
-                return None
+                raise ValueError("not enough recent close prices")
 
             latest = float(close_series.iloc[-1])
             prev   = float(close_series.iloc[-2])
 
-            if latest <= 0 or prev <= 0:
-                return None
+            if not all(math.isfinite(p) and p > 0 for p in (latest, prev)):
+                raise ValueError("invalid close price")
 
             trend = round(((latest - prev) / prev) * 100, 2)
             return {"price": round(latest, 4), "trend": trend}
 
         except Exception as exc:
-            print(f"  ⚠  {ticker} attempt {attempt}/{retries}: {exc}")
+            print(f"  ⚠  {ticker} ({period}) attempt {attempt}/{retries}: {exc}")
             if attempt < retries:
                 time.sleep(delay)
                 delay *= 2
